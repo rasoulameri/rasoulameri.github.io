@@ -37,11 +37,12 @@
 }
 
 .contact-left h1 {
-  margin: 0;
+  margin: 0 0 1rem;
   color: var(--text);
-  font-size: clamp(3.2rem, 7vw, 6rem);
-  line-height: 0.95;
-  letter-spacing: -0.07em;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
 }
 
 .contact-intro {
@@ -338,3 +339,17 @@
     grid-column: 2;
   }
 }
+
+/* ===== Academic affiliation and keyboard accessibility ===== */
+.contact-card-clean .profile-affiliation {
+  margin: 0.6rem 0 0;
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.contact-page a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.social-icons-clean { flex-wrap: wrap; }

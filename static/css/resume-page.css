@@ -35,9 +35,10 @@
   margin: 0;
   max-width: 1000px;
   color: var(--text);
-  font-size: clamp(2.4rem, 5vw, 4.6rem);
-  line-height: 1.03;
-  letter-spacing: -0.055em;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
 }
 
 .cv-lead {
@@ -431,4 +432,32 @@
   .certificate-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* Academic CV refinements */
+.cv-page .cv-hero h1 {
+  font-size: clamp(2rem, 4.2vw, 3.6rem);
+  overflow-wrap: break-word;
+}
+
+.cv-page .timeline {
+  border-left: 0;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.cv-page .timeline-item::before {
+  content: none;
+}
+
+.cv-page .education-item p {
+  overflow-wrap: break-word;
+}
+
+.cv-page .section-link {
+  white-space: normal;
+}
+
+.cv-page .cv-final-cta .button {
+  flex-shrink: 0;
 }
