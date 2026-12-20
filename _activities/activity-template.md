@@ -1,29 +1,27 @@
 ---
 layout: activity
-published: false
-title: "Replace with the activity title"
+published: true
+title: "Test Academic Activity"
 date: 2026-12-20
-category: "Seminars & Talks"
+category: "Research Meetings"
 location: "Kaohsiung Medical University, Taiwan"
-summary: "Write a short summary for the card and LinkedIn preview."
-image: ""
-image_alt: ""
-image_caption: ""
-gallery: []
+summary: "Testing the academic activity publishing system."
+image: "/static/media/profile.png"
+image_alt: "Temporary test image"
+gallery:
+  - src: "/static/media/profile.png"
+    alt: "Test gallery image"
+    caption: "Temporary gallery image"
 ---
 
 ## Overview
 
-Write the event report here.
+This is a temporary test of the academic activities system.
 
 ## Key Discussions
 
-Summarize the main scientific topics.
+Testing automatic page generation and content formatting.
 
 ## Research Insights
 
-Describe your own observations and insights.
-
-## Related Links
-
-Add public event or research links if available.
+Testing the publication workflow and photo gallery.
