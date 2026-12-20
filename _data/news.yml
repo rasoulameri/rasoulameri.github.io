@@ -1,0 +1,23 @@
+# Add each new item at the top of this list. The homepage displays the first five.
+# Date is a display label; keep newest entries first. HTML links and strong text are supported.
+
+  - date: "Dec 2026"
+    content: "Our <a href=\"https://doi.org/10.1016/j.engappai.2023.107717\" target=\"_blank\" rel=\"noopener\">systematic review on deep learning for industrial surface defect detection</a> has been recognized as a <strong>Highly Cited Paper</strong> by Clarivate."
+
+  - date: "Dec 2026"
+    content: "Joined Kaohsiung Medical University (KMU) as a Postdoctoral Researcher."
+
+  - date: "Oct 2026"
+    content: "Received my Ph.D. in Information Management from YunTech, Taiwan."
+
+  - date: "Sep 2026"
+    content: "Successfully defended my Ph.D. dissertation on deep learning for industrial surface defect segmentation."
+
+  - date: "2026"
+    content: "Published LACTNet for surface defect segmentation."
+
+  - date: "2024"
+    content: "Published systematic review work on deep learning for industrial surface defect detection."
+
+  - date: "2023"
+    content: "Published PM2.5 forecasting work integrating CEEMDAN, SVM, and LSTM."
