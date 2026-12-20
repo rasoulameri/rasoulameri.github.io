@@ -136,7 +136,7 @@ layout: null
   <h2>News</h2>
   <ul class="news-list">
     {% for item in site.data.news limit:5 %}
-    <li><span class="news-date">{{ item.date | escape }}</span><span>{{ item.content }}</span></li>
+    <li><span class="news-date">{{ item.date | escape }}</span><span class="news-entry"><span class="news-icon" aria-hidden="true">{{ item.icon | default: "📌" }}</span><span class="news-content">{{ item.content }}</span></span></li>
     {% endfor %}
   </ul>
   <p><a href="/news.html">View All News →</a></p>

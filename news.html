@@ -39,11 +39,11 @@ permalink: /news.html
 <main class="container">
   <p><a href="index.html">← Back to About</a></p>
   <div class="hero-simple"><div><h1>News Archive</h1></div></div>
-  <ul class="news-list">
-    {% for item in site.data.news %}
-    <li><span class="news-date">{{ item.date | escape }}</span><span>{{ item.content }}</span></li>
-    {% endfor %}
-  </ul>
+    <ul class="news-list">
+      {% for item in site.data.news %}
+      <li><span class="news-date">{{ item.date | escape }}</span><span class="news-entry"><span class="news-icon" aria-hidden="true">{{ item.icon | default: "📌" }}</span><span class="news-content">{{ item.content }}</span></span></li>
+      {% endfor %}
+    </ul>
 </main>
 <footer class="footer">© Copyright 2026 Rasoul Ameri. Hosted by GitHub Pages. Design inspired by clean academic portfolio themes.</footer>
 <script src="static/js/site.js"></script>

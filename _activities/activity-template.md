@@ -1,6 +1,6 @@
 ---
 layout: activity
-published: true
+published: false
 title: "Test Academic Activity"
 date: 2026-12-20
 category: "Research Meetings"
