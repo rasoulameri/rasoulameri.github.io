@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign description = page.description | default: page.summary | default: 'Academic activities, research meetings, seminars and collaborations by Rasoul Ameri.' %}
+  {% assign cover = page.image | default: '/static/media/profile.png' %}
+  <title>{{ page.title | escape }} | Rasoul Ameri, Ph.D.</title>
+  <meta name="description" content="{{ description | escape }}">
+  <meta name="author" content="Rasoul Ameri">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="{% if page.collection == 'activities' %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ page.title | escape }} | Rasoul Ameri">
+  <meta property="og:description" content="{{ description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ cover | absolute_url }}">
+  <meta property="og:image:alt" content="{{ page.image_alt | default: 'Rasoul Ameri' | escape }}">
+  <meta property="og:site_name" content="Rasoul Ameri">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.title | escape }}">
+  <meta name="twitter:description" content="{{ description | escape }}">
+  <meta name="twitter:image" content="{{ cover | absolute_url }}">
+  <link rel="stylesheet" href="/static/css/site.css">
+  <link rel="stylesheet" href="/static/css/activities-page.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body>
+  {% include activity-nav.html %}
+  {{ content }}
+  <footer class="footer">© {{ site.time | date: '%Y' }} Rasoul Ameri. Hosted by GitHub Pages.</footer>
+  <script src="/static/js/site.js"></script>
+  <script src="/static/js/activities.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+---
+layout: activity-base
+---
+<main class="container activity-page activity-report">
+  <a class="activity-back" href="/activities.html">← All activities</a>
+  <header class="activity-report-header">
+    <div class="activity-meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %d, %Y' }}</time>{% if page.category %}<span class="activity-category">{{ page.category | escape }}</span>{% endif %}</div>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.location %}<p class="activity-location">{{ page.location | escape }}</p>{% endif %}
+  </header>
+  {% if page.image and page.image != '' %}<figure class="activity-main-image"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}">{% if page.image_caption %}<figcaption>{{ page.image_caption | escape }}</figcaption>{% endif %}</figure>{% endif %}
+  <article class="activity-prose">{{ content }}</article>
+  {% if page.gallery and page.gallery.size > 0 %}
+    <section aria-labelledby="gallery-heading"><h2 id="gallery-heading">Photo Gallery</h2>
+      <div class="activity-gallery">
+        {% for photo in page.gallery %}
+        <figure><a href="{{ photo.src | relative_url }}" target="_blank" rel="noopener" aria-label="Open photo: {{ photo.alt | escape }}"><img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async"></a>{% if photo.caption %}<figcaption>{{ photo.caption | escape }}</figcaption>{% endif %}</figure>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+  <div class="activity-share"><a class="button primary" href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener">Share on LinkedIn ↗</a></div>
+</main>

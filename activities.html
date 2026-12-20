@@ -1,0 +1,41 @@
+---
+layout: activity-base
+title: Academic Activities
+description: Seminars, academic presentations, research meetings and scientific collaborations by Rasoul Ameri.
+permalink: /activities.html
+---
+<main class="container activity-page">
+  <header class="activity-header">
+    <h1>Academic Activities</h1>
+    <p>Seminars, research meetings, presentations, and academic collaborations.</p>
+  </header>
+  {% assign activities = site.activities | where_exp: 'item', 'item.published != false' | sort: 'date' | reverse %}
+  {% if activities.size > 0 %}
+    {% assign categories = activities | map: 'category' | uniq | sort %}
+    <div class="activity-filters" aria-label="Filter activities" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All Activities</button>
+      {% for category in categories %}
+      {% if category %}<button type="button" data-filter="{{ category | escape }}" aria-pressed="false">{{ category | escape }}</button>{% endif %}
+      {% endfor %}
+    </div>
+    <div class="activity-grid" id="activity-grid">
+      {% for item in activities %}
+      <article class="activity-card" data-category="{{ item.category | escape }}">
+        {% if item.image and item.image != '' %}
+        <a class="activity-cover-link" href="{{ item.url | relative_url }}" tabindex="-1" aria-hidden="true"><img class="activity-cover" src="{{ item.image | relative_url }}" alt="{{ item.image_alt | default: item.title | escape }}" loading="lazy" decoding="async"></a>
+        {% endif %}
+        <div class="activity-card-body">
+          <div class="activity-meta"><time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%B %d, %Y' }}</time>{% if item.category %}<span class="activity-category">{{ item.category | escape }}</span>{% endif %}</div>
+          <h2><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h2>
+          {% if item.location %}<p class="activity-location">{{ item.location | escape }}</p>{% endif %}
+          {% if item.summary %}<p>{{ item.summary | escape }}</p>{% endif %}
+          <a class="activity-read" href="{{ item.url | relative_url }}" aria-label="Read more: {{ item.title | escape }}">Read more →</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <p id="activity-filter-status" class="activity-sr-only" aria-live="polite"></p>
+  {% else %}
+    <div class="activity-empty"><p>Activity reports will be published here.</p></div>
+  {% endif %}
+</main>

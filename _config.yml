@@ -1,0 +1,14 @@
+url: "https://rasoulameri.github.io"
+baseurl: ""
+title: "Rasoul Ameri, Ph.D."
+markdown: kramdown
+collections:
+  activities:
+    output: true
+    permalink: /activities/:name/
+defaults:
+  - scope:
+      path: ""
+      type: activities
+    values:
+      layout: activity
